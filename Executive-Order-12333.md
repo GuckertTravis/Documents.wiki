@@ -36,7 +36,7 @@ The United States intelligence effort shall provide the President, the National 
 
 (g) All departments and agencies have a responsibility to prepare and to provide intelligence in a manner that allows the full and free exchange of information, consistent with applicable law and presidential guidance.
 
-### 1.2 The National Security Council. (https://www.whitehouse.gov/administration/donald-j-trump/)
+### 1.2 [The National Security Council.](https://www.whitehouse.gov/administration/donald-j-trump/)
 
 (a) **Purpose.** The National Security Council (NSC) shall act as the highest ranking executive branch entity that provides support to the President for review of, guidance for, and direction to the conduct of all foreign intelligence, counterintelligence, and covert action, and attendant policies and programs.
 
