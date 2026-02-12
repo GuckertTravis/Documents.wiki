@@ -1,6 +1,6 @@
 # The United States of America
 
-## United States Intelligence Activities
+## U.S. Intelligence Activities
 
 *As amended by Executive Orders 13284 (2003), 13355 (2004) and 13470 (2008)*
 
