@@ -568,8 +568,9 @@ Executive Orders 13354 and 13355 of August 27, 2004, are revoked; and paragraphs
 
 (c) This order is intended only to improve the internal management of the executive branch and is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity, by any party against the United States, its departments, agencies or entities, its officers, employees, or agents, or any other person.
 
+*Executive Order 12333, originally signed December 4, 1981, as amended through 2008.*
+![IMG_0200](https://github.com/user-attachments/assets/f04a3bc8-2c94-42b0-9df4-e49e77480dba)
+
 ---
 
-*Executive Order 12333, originally signed December 4, 1981, as amended through 2008.*
-![IMG_0200](https://github.com/user-attachments/assets/e1bb1f72-b279-4f91-bde9-58c0c38c8fdc)
 
