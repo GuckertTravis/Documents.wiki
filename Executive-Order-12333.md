@@ -570,4 +570,6 @@ Executive Orders 13354 and 13355 of August 27, 2004, are revoked; and paragraphs
 
 ---
 
-*Executive Order 12333, originally signed December 4, 1981, as amended through 2008.*# [text](url)
+*Executive Order 12333, originally signed December 4, 1981, as amended through 2008.*
+![IMG_0200](https://github.com/user-attachments/assets/e1bb1f72-b279-4f91-bde9-58c0c38c8fdc)
+
